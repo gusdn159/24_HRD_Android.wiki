@@ -44,3 +44,32 @@ a;
 scaleType = "fixXY" 가로 세로 크기를 화면에 맞춘다.
 "centerCrop" 중앙에 맞추고 자른다.
 
+new
+new 연산자는 java 의 heap 영역에 저장할 공간을 마련한 후, 메모리주소를 반환하고 생성자를 실행시킨다.
+새로운 객체를 생성한다는 뜻이다.
+
+
+    int add(int a, int b){
+        int sum = 0;
+        sum = a; //sum = a = result = 8
+        sum += b; //sum = 8 + 3 = 11
+        return sum; 
+int 가 출력이고 출력이 있으니 return이 필요
+
+클래스 구성하는 것들?
+멤버변수(필드), 멤버함수(메서드)
+
+static 키워드(중요)
+객체 생성 없이 호출가능
+로그 클래스
+객체 생성 없이 호출가능
+Log.e/Log.w/Log.i/Log.d/
+
+생성자 ->객체가 생성될때 호출
+소멸자 ->객체가 소멸될때 호출
+디폴트메서드
+
+콜백함수?
+
+4가지 상태 실행(active),일시정지(pause),정지(stop),불실행(inactive)
+-->onCreate(),onStart(),onRestart,onResume(),onPause(),onstop(),onDestroy()
