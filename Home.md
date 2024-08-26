@@ -73,3 +73,61 @@ Log.e/Log.w/Log.i/Log.d/
 
 4가지 상태 실행(active),일시정지(pause),정지(stop),불실행(inactive)
 -->onCreate(),onStart(),onRestart,onResume(),onPause(),onstop(),onDestroy()
+
+액티비티 전환
+Intent 클래스
+//인텐트 객체 생성
+Intent intent = new Intent(FirstScreen.this, SecondScreen.class);   <--new뒤가 생성자
+//새로운 화면 생성요청
+startActivity(intent);
+
+클래스 정의
+자바에서 클래스(class)란 객체를 정의하는 틀 또는 설계도와 같은 의미로 사용됩니다. 자바에서는 이러한 설계도인 클래스를 가지고, 여러 객체를 생성하여 사용하게 됩니다. 클래스는 객체의 상태를 나타내는 필드(field)와 객체의 행동을 나타내는 메소드(method)로 구성됩니다.
+
+참조는 주소를 가지고있음
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+<TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Main Activity"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:textColor="#000000"
+        />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Push"
+        android:textSize="30sp"
+        android:textColor="#000000"
+        />
+
+
+     app:layout_constraintTop_toBottomOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+
+
+바로가기:Intent.FLAG.ACTIVITY_CLEAR_TOP
+
+데이터전달:putExtera("key",value);
+
+*Application class <- 전역의 특징을 가지고 있음
+ 모든 Activity들은 Application에 언제든 접근 가능
+공통된 데이터를 여기에 저장, 로그인,db정보,네트워크 소켓
+android.app.Application Class를  상속받아서 사용한다.
+MyApplication myApplication = (MyApplication) getApplicationContext();
+onCreate(); onLowMemory(); onConfiguration Changed()
