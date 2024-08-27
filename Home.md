@@ -131,3 +131,26 @@ startActivity(intent);
 android.app.Application Class를  상속받아서 사용한다.
 MyApplication myApplication = (MyApplication) getApplicationContext();
 onCreate(); onLowMemory(); onConfiguration Changed()
+
+progressBar
+불확정 모드: 정확한 수치나 범위를 계산 못하는 경우
+확정 모드: 진행중인 상황을 정학히 수치로 표현하는 경우
+
+쓰레드(thread)-또 다른 하나의 실행 단위
+프로세스-실행 프로그램
+프로세스 안에 쓰레드가 실행된다.
+멀티 프로세스와 멀티 쓰레드의 차이는?
+프로세스는 프로세스 별로 독립된 메모리 공간을 할당받는다
+쓰레드는 스택영역만 다른 공간으로 할당 받고 나머지 영역은 공유한다.
+
+
+공유자원에 동시에 접근하면 문제가 발생한다 .
+->동기화를 통해서 해결한다.
+
+
+다음주 화요일 발표
+
+ActionBar actionBar = getSupportActionBar();
+actionBar.hide();
+
+액션바 제거
